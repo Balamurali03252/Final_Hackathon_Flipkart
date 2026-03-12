@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="FlipkartAutomationSuite">
+
+ <test name="FlipkartTest">
+
+  <classes>
+   <class name="tests.AddToCartTest"/>
+  </classes>
+
+ </test>
+
+</suite>
